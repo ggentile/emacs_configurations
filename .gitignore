@@ -1,0 +1,11 @@
+/eln-cache
+/elpa
+custom.el
+/history
+places
+recentf
+/snippets
+/auto-save-list
+..gitignore.~undo-tree~
+lsp-session-v1
+.lsp-session-v1
